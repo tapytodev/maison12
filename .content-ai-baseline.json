@@ -1,0 +1,199 @@
+{
+  "nav": {
+    "logo": "Maison 12",
+    "links": [
+      {
+        "label": "Anasayfa",
+        "href": "/"
+      },
+      {
+        "label": "Hakkımızda",
+        "href": "/hakkimizda"
+      },
+      {
+        "label": "İletişim",
+        "href": "/iletisim"
+      }
+    ],
+    "cta": {
+      "label": "Rezervasyon",
+      "href": "https://wa.me/905557778899?text=Maison%2012%20i%C3%A7in%20rezervasyon%20yapmak%20istiyorum"
+    }
+  },
+  "hero": {
+    "eyebrow": "No. 12 — Asmalı Mescit",
+    "title": "Mevsimin masada",
+    "subtitle": "Maison 12",
+    "intro": "Beyoğlu'nun arka sokaklarında, on iki sandalyelik bir bistro. Pazarın ne sunduğuna bakar, sonra menüyü yazarız.",
+    "primaryCta": {
+      "label": "Menüyü Gör",
+      "href": "/menu.pdf"
+    },
+    "secondaryCta": {
+      "label": "Rezervasyon Yap",
+      "href": "https://wa.me/905557778899?text=Maison%2012%20i%C3%A7in%20rezervasyon%20yapmak%20istiyorum"
+    },
+    "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600&q=85",
+    "imageCaption": "Akşam servisi · Salon"
+  },
+  "philosophy": {
+    "eyebrow": "Mutfak — 01",
+    "title": "Pazardan masaya, sade ve dürüst.",
+    "paragraphs": [
+      "Her sabah Beyoğlu pazarına gider, o gün ne taze ise onu yazarız. Menü kısa, malzeme net, tabak sade.",
+      "Akdeniz mutfağının modern bir okuması: zeytinyağı, otlar, mevsim sebzeleri ve özenle eşleştirilmiş küçük üretici şarapları."
+    ],
+    "signature": "Şef · Selim Aydın"
+  },
+  "gallery": {
+    "eyebrow": "Mekan — 02",
+    "title": "On iki sandalye, bir bar, sıcak bir ışık.",
+    "intro": "Eski bir Beyoğlu apartmanının zemin katı. Açık tuğla, ahşap masalar, ketenler ve elle dökülmüş porselenler — sahnenin kendisi de yemeğin parçası.",
+    "images": [
+      {
+        "src": "https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1200&q=85",
+        "alt": "Servise hazırlanan tabak",
+        "caption": "Mevsim sebzeleri · Beurre blanc",
+        "span": "tall"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=1200&q=85",
+        "alt": "Şarap ve masa detayı",
+        "caption": "Doğal şarap seçkisi",
+        "span": "wide"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=1000&q=85",
+        "alt": "Salon iç mekan",
+        "caption": "Salon · Akşam",
+        "span": "small"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1481833761820-0509d3217039?w=1200&q=85",
+        "alt": "El yapımı porselen detay",
+        "caption": "El dökümü porselen",
+        "span": "small"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=85",
+        "alt": "Mum ışığında masa",
+        "caption": "Servis öncesi sessizlik",
+        "span": "wide"
+      }
+    ]
+  },
+  "footer": {
+    "brand": "Maison 12",
+    "tagline": "Mevsimin masada — Asmalı Mescit, Beyoğlu.",
+    "columns": [
+      {
+        "title": "Ziyaret",
+        "items": [
+          {
+            "label": "Sofyalı Sk. No: 12",
+            "href": "/iletisim"
+          },
+          {
+            "label": "Beyoğlu / İstanbul",
+            "href": "/iletisim"
+          }
+        ]
+      },
+      {
+        "title": "Saatler",
+        "items": [
+          {
+            "label": "Salı — Cumartesi",
+            "href": ""
+          },
+          {
+            "label": "18:00 — 24:00",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "title": "İletişim",
+        "items": [
+          {
+            "label": "0555 777 88 99",
+            "href": "tel:+905557778899"
+          },
+          {
+            "label": "reservations@maison12.com",
+            "href": "mailto:reservations@maison12.com"
+          },
+          {
+            "label": "@maison12restaurant",
+            "href": "https://instagram.com/maison12restaurant"
+          }
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "İletişim",
+    "title": "Bir masa ayırtın.",
+    "intro": "Rezervasyon için en hızlı yol WhatsApp. Telefonu da açıyoruz — servis sırasında biraz geç dönebiliriz, anlayışınız için teşekkürler.",
+    "whatsapp": {
+      "label": "Rezervasyon için yazın",
+      "sub": "WhatsApp · genellikle birkaç dakika içinde",
+      "href": "https://wa.me/905557778899?text=Maison%2012%20i%C3%A7in%20rezervasyon%20yapmak%20istiyorum"
+    },
+    "details": [
+      {
+        "label": "Telefon",
+        "value": "0555 777 88 99",
+        "href": "tel:+905557778899"
+      },
+      {
+        "label": "E-posta",
+        "value": "reservations@maison12.com",
+        "href": "mailto:reservations@maison12.com"
+      },
+      {
+        "label": "Adres",
+        "value": "Asmalı Mescit, Sofyalı Sokak No: 12\nBeyoğlu / İstanbul",
+        "href": "https://www.google.com/maps/search/?api=1&query=Sofyal%C4%B1+Sokak+12+Beyo%C4%9Flu"
+      },
+      {
+        "label": "Instagram",
+        "value": "@maison12restaurant",
+        "href": "https://instagram.com/maison12restaurant"
+      }
+    ],
+    "hours": [
+      {
+        "day": "Salı",
+        "time": "18:00 — 24:00"
+      },
+      {
+        "day": "Çarşamba",
+        "time": "18:00 — 24:00"
+      },
+      {
+        "day": "Perşembe",
+        "time": "18:00 — 24:00"
+      },
+      {
+        "day": "Cuma",
+        "time": "18:00 — 24:00"
+      },
+      {
+        "day": "Cumartesi",
+        "time": "18:00 — 24:00"
+      },
+      {
+        "day": "Pazar",
+        "time": "Kapalı"
+      },
+      {
+        "day": "Pazartesi",
+        "time": "Kapalı"
+      }
+    ],
+    "mapImage": "https://images.unsplash.com/photo-1519677100203-a0e668c92439?w=1600&q=85",
+    "mapHref": "https://www.google.com/maps/search/?api=1&query=Sofyal%C4%B1+Sokak+12+Beyo%C4%9Flu",
+    "heroImage": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600&q=85"
+  }
+}
